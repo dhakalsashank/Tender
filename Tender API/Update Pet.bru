@@ -1,0 +1,22 @@
+meta {
+  name: Update Pet
+  type: http
+  seq: 3
+}
+
+put {
+  url: http://localhost:3000/pets/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "LunaUpdated"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

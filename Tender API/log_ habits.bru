@@ -1,0 +1,22 @@
+meta {
+  name: log_ habits
+  type: http
+  seq: 9
+}
+
+post {
+  url: http://localhost:3000/pets/1/habits/1/logs
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "note": "Completed morning run"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

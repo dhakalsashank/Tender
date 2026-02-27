@@ -1,0 +1,29 @@
+meta {
+  name: Get-Habits
+  type: http
+  seq: 8
+}
+
+get {
+  url: http://localhost:3000/pets/1/habits
+  body: json
+  auth: inherit
+}
+
+body:json {
+  [
+    {
+      "id": 1,
+      "petId": 1,
+      "name": "Morning Run",
+      "category": "fitness",
+      "targetFrequency": 3,
+      "statBoost": "energy"
+    }
+  ]
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
